@@ -1,3 +1,4 @@
+
 # DIACDE
 
 Front-end operacional para a área de negócio revisar grupos, termos e textos resultantes do pipeline de normalização.
@@ -131,3 +132,4 @@ lib/
 - exportação CSV/XLSX a partir da interface
 - dashboard com métricas por revisor e por coluna
 - diff visual mais sofisticado para textos longos
+
